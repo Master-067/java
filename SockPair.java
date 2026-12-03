@@ -24,7 +24,7 @@ public class SockPair{
                 pairs += count / 2;
             }
         }
-        System.out.println("odd pair of socks : "+pairs);
+        System.out.println("pair of socks : "+pairs);
         sc.close();
     }
 }
