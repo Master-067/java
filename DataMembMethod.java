@@ -1,6 +1,6 @@
 class hell{
     int a = 10;
-    private void display(){
+    void display(){
         System.out.println(a);
     }
 }
