@@ -1,5 +1,5 @@
 package oops;
-import java.util.Arrays;
+
 public class Students {
     //features of student 
     // these variables can be only accessed after creating a object
@@ -7,7 +7,7 @@ public class Students {
     String name;
     String address;
     double marks;
-    String semester;
+    int semester;
 
     static String college ="aaaaa";
     //static variables can only be accesed without creating object

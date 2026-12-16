@@ -22,7 +22,7 @@ public class Hike {
                 seaLevel--;
             }
         }
-
+        sc.close();
         System.out.println(valley);
     }
 }
