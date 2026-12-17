@@ -3,7 +3,7 @@ class Students{
     String name ;
     int id ;
 
-    void studentDetails(String name, int id){
+    Students(String name, int id){
         this.name = name;
         this.id = id;
         count++;
@@ -16,12 +16,10 @@ class Students{
     }
 
     public static void main(String[] args){
-        Students s1 = new Students();
-        s1.studentDetails("hi",1);
+        Students s1 = new Students("hi",1);
         s1.display();
 
-        Students s2 = new Students();
-        s2.studentDetails("hi",2);
+        Students s2 = new Students("hello",2);
         s2.display();
     }
 
